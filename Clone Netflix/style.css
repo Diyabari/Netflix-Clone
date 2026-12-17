@@ -1,0 +1,237 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #141414;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: #111;
+    gap: 15px;
+}
+
+.logo {
+    color: #e50914;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #e50914;
+}
+
+
+/* SEARCH BAR */
+
+.search-box {
+    position: relative;
+}
+
+#searchInput {
+    padding: 10px;
+    width: 190px;
+    background: #222;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+    outline: none;
+}
+
+#searchInput::placeholder {
+    color: #aaa;
+}
+
+
+/* SEARCH SUGGESTIONS */
+
+#suggestions {
+    position: absolute;
+    top: 42px;
+    left: 0;
+    width: 220px;
+    background: #222;
+    border-radius: 5px;
+    z-index: 100;
+    overflow: hidden;
+}
+
+.suggestion-item {
+    padding: 12px;
+    cursor: pointer;
+    color: white;
+}
+
+.suggestion-item:hover {
+    background: #444;
+}
+
+.no-result {
+    padding: 12px;
+    color: #aaa;
+}
+
+
+/* SIGN IN BUTTON */
+
+.signin {
+    background: #e50914;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    height: 500px;
+
+    background:
+        linear-gradient(to right, #000 10%, transparent),
+        linear-gradient(to top, #141414, transparent 35%),
+        url("https://image.tmdb.org/t/p/original/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg")
+        center/cover;
+
+    display: flex;
+    align-items: center;
+    padding: 50px;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+
+/* EXPLORE BUTTON */
+
+.watch-btn {
+    background: #e50914;
+    color: white;
+    border: none;
+    padding: 13px 30px;
+    font-size: 17px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.watch-btn:hover,
+.signin:hover {
+    background: #b20710;
+}
+
+
+/* MOVIE SECTIONS */
+
+.movie-section {
+    padding: 30px 5%;
+}
+
+.movie-section h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.movie-container {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    padding: 10px 5px 20px;
+}
+
+.movie-container img {
+    width: 200px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.movie-container img:hover {
+    transform: scale(1.08);
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #080808;
+    color: #aaa;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 8px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    nav {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero {
+        height: 400px;
+        padding: 25px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .movie-container img {
+        width: 145px;
+        height: 210px;
+    }
+}
